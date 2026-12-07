@@ -1,4 +1,4 @@
-name: StarcSec UI Build and Push
+name: StarcSec UI Build and Push 9 
 
 on:
   push:
